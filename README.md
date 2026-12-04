@@ -71,3 +71,7 @@ The aim is to design and simulate a 2:1 multiplexer (MUX) using Synopsys EDA too
 3. The waveform analysis demonstrated proper switching behavior for different control signal states.
 
 
+
+
+
+
